@@ -18,7 +18,7 @@ exercise_directory="$exercism_directory/$1/$2"
 
 if [ -d $exercise_directory ]; then
 	# Start new tmux session
-	tmux0 new -s exercism -d
+	tmux new -s exercism -d
 
 	# Split window into panes
 	tmux split-window -h -t exercism
